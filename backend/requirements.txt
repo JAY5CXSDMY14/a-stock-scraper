@@ -1,0 +1,8 @@
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+requests==2.31.0
+pandas==2.1.4
+numpy==1.26.2
+baostock==0.8.8
+python-dateutil==2.8.2
+aiohttp==3.9.1
